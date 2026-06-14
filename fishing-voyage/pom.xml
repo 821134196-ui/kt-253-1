@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.fishery</groupId>
+        <artifactId>fishery-supervision</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>fishing-voyage</artifactId>
+    <name>fishing-voyage</name>
+    <description>出海申报审批模块 - 申报实体、状态机、准入校验、审批流转</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.fishery</groupId>
+            <artifactId>fishing-common</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.fishery</groupId>
+            <artifactId>fishing-vessel-crew</artifactId>
+        </dependency>
+    </dependencies>
+</project>
